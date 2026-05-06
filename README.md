@@ -31,13 +31,13 @@ PWM, events, analog read, ... not implemented
   
   
 ## Building  
-1) Install build-essential, python, python-dev, python-setuptools, git  
+1) Install dependencies: apt install -y build-essential python3 python3-dev python3-setuptools git 
 2) git clone https://github.com/aalku/RPi.GPIO-Amlogic-BPiM5.git
 3) cd RPi.GPIO-Amlogic  
-4) sudo python setup.py clean --all  
-5) sudo python setup.py build install  
+4) sudo python3 setup.py clean --all  
+5) sudo python3 setup.py build install  
 
 ## Notes  
-Apps require root (eg 'sudo python testapp.py')  
+Apps require root (eg 'sudo python3 testapp.py')  
 When using BCM mode, RPi BCM numbers are passed to GPIO.xxx and translated internally to Amlogic GPIO numbers  
 Compare RPi connector pinout / BCM chart and Amlogic pinout to match RPi BCM with Amlogic pins  
